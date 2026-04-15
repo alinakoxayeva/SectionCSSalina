@@ -1,12 +1,12 @@
 
-.project-s {
+.project {
     padding: 140px 0; 
     width: 100%;
     display: flex;
     justify-content: center;
 }
 
-.container1 {
+.container {
     display: flex;
     max-width: 1480px;
     width: 1480px; 
@@ -15,15 +15,19 @@
     gap: 60px;
 }
 
-.text-s1 {
+.text_s {
     max-width: 672px;
     display: flex;
     flex-direction: column;
     gap: 24px;
 }
 
-.image-s1 {
+ .project .image_s {
     background-color: #C4DEFD;
+    width: 748px;
+    height: 547px;
+}
+ .work .image_s {
     width: 748px;
     height: 547px;
 }
@@ -65,37 +69,11 @@ a {
 }
 /* ------------------------------------------------ */
 
-.work-s {
+.work {
     padding: 140px 0;
     width: 100%;
     display: flex;             
     justify-content: center;   
-}
-
-.container2 {
-    display: flex;
-    max-width: 1480px;
-    height: 661px;
-    align-items: center;
-    justify-content: center; 
-    gap: 100px;  
-}
-
-.image-s2 {
-    flex: 1; 
-    max-width: 710px;
-}
-
-.image-s2 img {
-    width: 100%; 
-    height: auto;
-}
-
-.text-s2 {
-    max-width: 670px;
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
 }
 .try-it {
     display: flex; 

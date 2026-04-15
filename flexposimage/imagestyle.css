@@ -1,0 +1,95 @@
+.container {
+    background-color: none;
+    position: relative; 
+    width: 650px;
+    height: 650px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px auto; 
+}
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    background-color: white;
+    border-radius: 5px;
+    width: 80px;
+    height: 80px;
+    box-shadow: 10px 10px 30px rgba(0,0,0,0.1);
+}
+.big_outline {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    border-color:dodgerblue;
+    border-style: dashed;
+    border-radius: 50%;
+    width: 600px;
+    height: 600px;
+    transform: scale(1);
+    opacity: 60%;
+    margin: 0;
+}
+.small_outline {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    border-color:dodgerblue;
+    border-style: dashed;
+    border-radius: 50%;
+    width: 300px;
+    height: 300px;
+    transform: scale(1);
+    opacity: 60%;
+    margin: 0;
+}
+.point {
+    position: absolute;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+}
+.blue , .left{
+    background-color: #579ff7;
+    transform: translate(-50%, -50%) rotate(180deg) translateX(150px);
+}
+.right {
+    background-color: #579ff7;
+    transform: translate(-50%, -50%) rotate(0deg) translateX(150px);
+}
+.red {
+    background-color: #ed645f;
+    transform: translate(-50%, -50%) rotate(180deg) translateX(300px);
+}
+.green {
+    background-color: #5bc77e;
+    transform: translate(-50%, -50%) rotate(-90deg) translateX(150px);
+
+}
+.orange {
+    background-color: #f5c16e;
+    transform: translate(-50%, -50%) rotate(90deg) translateX(150px);
+}
+.left_b {
+    background-color: #579ff7;
+    transform: translate(-50%, -50%) rotate(-45deg) translateX(300px);
+}
+.right_b {
+    background-color: #579ff7;
+    transform: translate(-50%, -50%) rotate(135deg) translateX(300px);
+}
+.yellow {
+    background-color: #fadc66;
+    transform: translate(-50%, -50%) rotate(-120deg) translateX(300px);
+}
+.green_second {
+    background-color: #5bc77e;
+    transform: translate(-50%, -50%) rotate(15deg) translateX(300px);
+}
+
